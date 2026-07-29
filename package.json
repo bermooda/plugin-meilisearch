@@ -1,0 +1,14 @@
+{
+  "name": "@bermooda/meilisearch",
+  "version": "0.1.0",
+  "description": "External search engine provider for fast faceted product search on large catalogs.",
+  "bermooda": {
+    "title": "Meilisearch",
+    "slug": "meilisearch",
+    "engine": ">=0.1.0"
+  },
+  "license": "MIT",
+  "files": [
+    "**/*"
+  ]
+}
