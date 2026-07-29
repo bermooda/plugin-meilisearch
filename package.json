@@ -1,5 +1,5 @@
 {
-  "name": "@bermooda/meilisearch",
+  "name": "@bermooda/plugin-meilisearch",
   "version": "0.1.0",
   "description": "External search engine provider for fast faceted product search on large catalogs.",
   "bermooda": {
@@ -10,5 +10,14 @@
   "license": "MIT",
   "files": [
     "**/*"
-  ]
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bermooda/plugin-meilisearch.git"
+  },
+  "homepage": "https://github.com/bermooda/plugin-meilisearch",
+  "bugs": "https://github.com/bermooda/plugin-meilisearch/issues"
 }
