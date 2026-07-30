@@ -12,11 +12,12 @@
     "**/*"
   ],
   "publishConfig": {
-    "access": "public"
+    "access": "public",
+    "provenance": true
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/bermooda/plugin-meilisearch.git"
+    "url": "git+https://github.com/bermooda/plugin-meilisearch.git"
   },
   "homepage": "https://github.com/bermooda/plugin-meilisearch",
   "bugs": "https://github.com/bermooda/plugin-meilisearch/issues"
