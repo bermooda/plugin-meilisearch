@@ -1,0 +1,44 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "ignorePatterns": [
+    "node_modules/**",
+    "dist/**",
+    "coverage/**",
+    "CHANGELOG.md",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.mts",
+    "**/*.cts"
+  ],
+  "plugins": ["react"],
+  "rules": {
+    "no-unused-vars": "warn"
+  },
+  "overrides": [
+    {
+      "files": ["**/*.js", "**/*.jsx"],
+      "rules": {
+        "no-restricted-imports": [
+          "error",
+          {
+            "patterns": [
+              {
+                "group": ["#/plugins/**"],
+                "message": "Inside a plugin, import sibling plugin modules with relative paths. Keep `#/…` only for core app modules (core, components, libs, utils, etc.)."
+              },
+              {
+                "group": [
+                  "#/libs/prisma",
+                  "#/libs/prisma.server",
+                  "#/libs/prisma/**",
+                  "#prisma/**"
+                ],
+                "message": "Plugins should not import Prisma directly. Prefer domain APIs from `#/core/*`, `ctx.plugin` for PluginData, or namespaced settings helpers — not raw `ctx.db`."
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
