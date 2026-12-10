@@ -10,7 +10,7 @@
     "**/*.mts",
     "**/*.cts"
   ],
-  "plugins": ["react"],
+  "plugins": [],
   "rules": {
     "no-unused-vars": "warn"
   },
@@ -24,16 +24,34 @@
             "patterns": [
               {
                 "group": ["#/plugins/**"],
-                "message": "Inside a plugin, import sibling plugin modules with relative paths. Keep `#/…` only for core app modules (core, components, libs, utils, etc.)."
+                "message": "Inside a plugin, import sibling plugin modules with relative paths. Keep `#/…` only for core app modules (core, libs, ui, utils, etc.)."
               },
               {
                 "group": [
-                  "#/libs/prisma",
-                  "#/libs/prisma.server",
-                  "#/libs/prisma/**",
-                  "#prisma/**"
+                  "#/libs/db",
+                  "#/libs/db/**",
+                  "drizzle-orm",
+                  "drizzle-orm/**"
                 ],
-                "message": "Plugins should not import Prisma directly. Prefer domain APIs from `#/core/*`, `ctx.plugin` for PluginData, or namespaced settings helpers — not raw `ctx.db`."
+                "message": "Plugins should not query the database directly. Prefer domain APIs from `#/core/*`, `ctx.plugin` for PluginData, or namespaced settings helpers — not raw `ctx.db`."
+              },
+              {
+                "group": [
+                  "react",
+                  "react/**",
+                  "react-dom",
+                  "react-dom/**",
+                  "react-router",
+                  "react-router/**",
+                  "@react-router/**",
+                  "@headlessui/react",
+                  "@heroicons/react",
+                  "@heroicons/react/**",
+                  "@dnd-kit/**",
+                  "sonner",
+                  "@testing-library/react"
+                ],
+                "message": "bermooda has no React: write UI with remix/component and take icons from #/ui/public/icons."
               }
             ]
           }

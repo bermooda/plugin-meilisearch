@@ -2,6 +2,7 @@
   "name": "@bermooda/plugin-meilisearch",
   "version": "0.1.0",
   "description": "External search engine provider for fast faceted product search on large catalogs.",
+  "type": "module",
   "bermooda": {
     "title": "Meilisearch",
     "slug": "meilisearch",
@@ -22,6 +23,7 @@
   "homepage": "https://github.com/bermooda/plugin-meilisearch",
   "bugs": "https://github.com/bermooda/plugin-meilisearch/issues",
   "scripts": {
+    "test": "node --import ./test/register.js --test \"provider/**/*.test.server.js\"",
     "lint": "oxlint . && oxfmt --check .",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check ."
