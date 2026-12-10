@@ -23,6 +23,7 @@
   "homepage": "https://github.com/bermooda/plugin-meilisearch",
   "bugs": "https://github.com/bermooda/plugin-meilisearch/issues",
   "scripts": {
+    "test": "node --import ./test/register.js --test \"provider/**/*.test.server.js\"",
     "lint": "oxlint . && oxfmt --check .",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check ."

@@ -67,3 +67,12 @@ sees**. Titles must also be Conventional Commits (`feat: …`, `fix: …`, etc.)
 
 Configure this GitHub repo as a trusted publisher on npm for `@bermooda/plugin-meilisearch`
 (OIDC). No `NPM_TOKEN` secret is used.
+
+### Tests
+
+`npm test` runs the tests on Node's test runner (`node --test`). bermooda no
+longer runs tests inside installed plugins, so they run here, outside a shop:
+`test/register.js` maps the shop's `#/…` imports to the stand-ins in
+`test/app/` (for example `#/core/search/index.server` →
+`test/app/core/search/index.server.js`). Add a stand-in there when the plugin
+imports another core module.
