@@ -1,6 +1,6 @@
 {
   "name": "@bermooda/plugin-meilisearch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "External search engine provider for fast faceted product search on large catalogs.",
   "type": "module",
   "bermooda": {
